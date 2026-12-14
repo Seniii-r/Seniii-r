@@ -11,7 +11,7 @@ I work Tier 2/3 support at North York General Hospital, a 24/7 clinical environm
 
 ## Featured
 
-| Project | What it shows |
+| Project | Description |
 |---|---|
 | [homelab-k3s](https://github.com/Seniii-r/homelab-k3s) | HA Kubernetes on bare metal, LAN addressing, remote access design, written documentation |
 | [over-the-wire](https://github.com/Seniii-r/over-the-wire) | Linux and networking fundamentals through the Bandit wargame: SSH keys, nc, openssl s_client, nmap |
